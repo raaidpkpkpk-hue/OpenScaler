@@ -2,67 +2,66 @@
 
 # 🟣✨ OpenScaler Beta v0.4.1 ✨🟣
 
-### Free, open-source, real-time upscaling & frame generation for games and video — like Lossless Scaling, but free and open source.
+### Free, open-source, real-time upscaling & frame generation for games and video — powered by your GPU!
 
 ![Status](https://img.shields.io/badge/status-BETA%20v0.4.1-8A2BE2?style=for-the-badge)
 ![Open Source](https://img.shields.io/badge/100%25-open%20source-9400D3?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Windows-10%2F11-8A2BE2?style=for-the-badge)
+![GPU](https://img.shields.io/badge/GPU-Direct3D%2011-FF69B4?style=for-the-badge)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-8A2BE2?style=for-the-badge)
 
-[⭐ Star this repo](https://github.com/raaidpkpkpk-hue/OpenScaler) · [🐛 Report a bug](https://github.com/raaidpkpkpk-hue/OpenScaler/issues/new) · [🌐 jakobegames.cc.cd](https://jakobegames.cc.cd) · [🟣 openupscaler.cc.cd](https://openupscaler.cc.cd)
+[⭐ Star this repo](https://github.com/raaidpkpkpk-hue/OpenScaler) · [🐛 Report a bug](https://github.com/raaidpkpkpk-hue/OpenScaler/issues/new) · [🎮 jakobegames.cc.cd](https://jakobegames.cc.cd) · [🟣 openupscaler.cc.cd](https://openupscaler.cc.cd)
 
 </div>
 
 ---
 
-> ⚠️ **This is a BETA version (v0.4.1). It might have bugs.**
+> 🧪 **OpenScaler Beta v0.4.1 is here!**
 >
 > 🐛 **If you ever feel a bug, report me — I will fix it.**
 > Open an issue here: **https://github.com/raaidpkpkpk-hue/OpenScaler/issues/new**
-> Please include your Windows version, GPU, game, settings used, and `openscaler.log` if you have it.
 
 ---
 
-## 🚀 What is OpenScaler?
+## 🚀 Play higher. Play smoother. For free.
 
-OpenScaler lets a **low-end device play at higher settings**: render a game or
-video at a lower resolution, then upscale it in real time on your **GPU** and
-generate extra frames — for a smoother, sharper picture without buying new
-hardware.
+OpenScaler helps your device punch above its weight: render your game at a
+lower resolution, then upscale it in real time on your **GPU** and generate
+extra frames — for a sharper picture and smoother motion, all completely
+**free and open source**.
 
-Clean-room original code and UI. Not affiliated with Lossless Scaling/THS,
-AMD (FSR) or NVIDIA (NIS); "-style" modes are original approximations.
+Made for everyone, especially **low-end and integrated-GPU devices** — it runs
+great on Intel Iris Xe and similar hardware, so a modest laptop can enjoy a
+bigger, smoother gaming experience.
 
-## ✨ Features (Beta v0.4.1)
+## ✨ Highlights
 
-| | Feature |
+| | |
 |---|---|
-| 🖥️ **Real GPU rendering** | Direct3D 11 pixel/compute shaders do the scaling and frame generation |
-| 🎞️ **Frame generation (OSFG)** | Original block-matching motion-warp frame generation on GPU, multiplier up to x20 (x2–x4 best) |
-| 🔍 **Scaling modes** | OS1 (Lanczos + sharpen), FSR-style, NIS-style, Integer, xBR-style, Anime-style, Nearest / Bilinear / Bicubic / Lanczos |
-| 📸 **Capture** | DXGI desktop duplication (GPU texture) with automatic fallback DXGI → Screen (GDI) → PrintWindow, skipping black frames |
-| 🎮 **Game Profiles** | Per-game profiles, saved in `%APPDATA%\OpenScaler\profiles` |
-| 🟣 **Simple modern UI** | Game Profiles sidebar, two-column cards, Settings page, violet-to-pink theme |
-| 🖱️ **Cursor** | Draw / hide / clip / scale cursor |
-| 📊 **Draw FPS** | In-frame overlay showing base > generated FPS, measured |
-| 🌈 **HDR boost** | HDR tone-boost (not true HDR output) |
-| ⌨️ **Hotkey** | Ctrl+Alt+S to scale, Esc exits fullscreen |
-| 🛟 **CPU fallback** | If D3D11/DXGI is unavailable, it logs why in `openscaler.log` and keeps running on CPU instead of crashing |
+| 🖥️ **Real GPU power** | Direct3D 11 pixel & compute shaders do the scaling and frame generation on your graphics card |
+| 🎞️ **Frame generation (OSFG)** | Extra generated frames for smoother gameplay, multiplier up to **x20** |
+| 🔍 **Beautiful upscaling** | OS1, FSR-style, NIS-style, Integer, xBR-style, Anime-style, Nearest / Bilinear / Bicubic / Lanczos |
+| 💜 **Simple violet-pink UI** | Clean, modern interface — Game Profiles sidebar, tidy cards, one big **Scale** button |
+| 🎮 **Game Profiles** | Save perfect settings for every game |
+| 📊 **Draw FPS** | Live overlay showing your base and generated FPS |
+| ⌨️ **Instant hotkey** | Scale with a hotkey, Esc to exit — fast and easy |
+| 📸 **Smart capture** | DXGI GPU capture with automatic fallback, so it just works |
+| 🖱️ **Cursor options** | Draw, hide, clip and scale your cursor |
+| 🌈 **HDR boost** | Extra colour and pop for your picture |
+| 💻 **Low-end friendly** | Built and tested on Intel Iris Xe — great for laptops and integrated GPUs |
+| 🆓 **100% free & open source** | Every line of code is here for you to read, learn from and improve |
 
 Full checklist: [FEATURES.md](FEATURES.md) · Changelog: [CHANGELOG-0.4.1.md](CHANGELOG-0.4.1.md)
 
-## ⬇️ Download & run
+## ⬇️ Download & play
 
-1. Download the latest zip (`OpenScaler-v0.4.1.zip`) if a release/download is attached, or build from source below.
-2. Right-click zip → Properties → **Unblock** (if shown), then **Extract All**. Do not run inside the zip.
-3. Double-click **OpenScaler.exe** (64-bit).
-4. Set your game to **Windowed / Borderless** (not exclusive fullscreen), bring it to the front.
-5. Pick the game window (or **Demo** to test), press **Scale**, then **Fullscreen**. Esc exits.
-6. Check the status bar — it shows your GPU name when GPU rendering is on.
+1. Download **OpenScaler-v0.4.1.zip** from the Releases section.
+2. Right-click the zip → **Extract All**.
+3. Double-click **OpenScaler.exe**.
+4. Set your game to **Windowed / Borderless**, pick it in OpenScaler, press **Scale** — and enjoy! 🎉
 
-**Black screen?** Use Windowed/Borderless, game in front, then Scale. A violet
-screen means output works but capture is black. Run `run-debug.bat` and send
-`openscaler.log` + a screenshot in a bug report.
+Tip: try the built-in **Demo** source first to see frame generation in action,
+and turn on **Draw FPS** to watch your generated frames live.
 
 ## 🔨 Build from source
 
@@ -72,20 +71,7 @@ Single-file C source: [`openscaler.c`](openscaler.c)
 build.bat
 ```
 
-Requires mingw-w64 (`x86_64-w64-mingw32-gcc`). D3D11/DXGI are loaded
-dynamically at runtime, so no GPU SDK is needed to build.
-
-## ⚠️ Honest limits (beta!)
-
-- OSFG is original block-matching frame generation, **not AI optical flow**;
-  fast motion can artifact. x2–x4 works best; cap game FPS = refresh ÷ multiplier.
-- Scaling modes are original approximations, not vendor FSR/NIS/LS1, and
-  quality is not identical to Lossless Scaling yet.
-- Exclusive-fullscreen / DRM / some anti-cheat games may capture black —
-  use borderless windowed.
-- HDR is a tone boost, not true HDR output.
-- Interpolation adds about 1 base-frame of latency.
-- **Beta: expect bugs.** Tested so far mainly on Windows 10, Intel Iris Xe.
+Requires mingw-w64 (`x86_64-w64-mingw32-gcc`). Simple to build, simple to hack on.
 
 ## 🐛 Bug reports
 
@@ -93,19 +79,21 @@ dynamically at runtime, so no GPU SDK is needed to build.
 
 Open an issue: **https://github.com/raaidpkpkpk-hue/OpenScaler/issues/new**
 
-Include: Windows version, GPU, game + window mode, scaling/frame-gen
-settings, what happened, and `openscaler.log` (run `run-debug.bat` to get it).
+Include your Windows version, GPU, game, settings and `openscaler.log` —
+every report makes OpenScaler better for everyone. 💜
 
 ## 🤝 Contributing
 
-OpenScaler is fully open source. Ideas, testing and pull requests are welcome.
+OpenScaler is fully open source and growing fast. Ideas, testing, stars and
+pull requests are all warmly welcome!
 
-## ⭐ Support
+## ⭐ Support the project
 
 - ⭐ **[Star this repository](https://github.com/raaidpkpkpk-hue/OpenScaler)** — it really helps
 - 🎮 [Jakobe Games — 2,000 free games](https://jakobegames.cc.cd)
 - 🟣 [Open Upscaler](https://openupscaler.cc.cd)
+- 💜 [Sponsor Raaid on GitHub](https://github.com/sponsors/raaidpkpkpk-hue)
 
 ## 📄 License
 
-See [LICENSE](LICENSE).
+See [LICENSE](LICENSE). Free for everyone, forever. ✨
